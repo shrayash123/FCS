@@ -6,8 +6,8 @@ mkdir -p git-practical
 cd git-practical || exit
 
 git init
-git config user.name "Nihal Agarwal"
-git config user.email "nihal@example.com"
+git config user.name "Shrayash Aryal"
+git config user.email "shrayash@example.com"
 
 echo "# Git Practical" > README.md
 git status
