@@ -11,7 +11,7 @@ git commit -m "Initial commit"
 
 git branch -M main
 # Replace USERNAME and REPOSITORY with your actual GitHub repo URL
-git remote add origin https://github.com/nihal1538/REPOSITORY.git
+git remote add origin https://github.com/shrayash123/REPOSITORY.git
 git remote -v
 git push -u origin main
 
